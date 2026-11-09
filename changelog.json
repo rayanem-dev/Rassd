@@ -1,0 +1,14 @@
+[
+  {
+    "id": "2026-11-09-100",
+    "date": "2026-11-09",
+    "title": "Version 1.0.0 — Raasd : rapports journaliers par service",
+    "changes": [
+      "Chaque agent saisit son rapport du jour (effectif, avancement par ouvrage, travaux, difficultés, photos et vidéos).",
+      "Le chef de service vise les rapports de son équipe, rédige la synthèse du service et valide son consolidé.",
+      "La direction suit tous les services sur une synthèse du jour, génère le consolidé général et l'envoie par e-mail.",
+      "L'administrateur configure tout : utilisateurs par service, services, chantiers, rôles et droits, règles d'envoi, vocabulaire, couleurs, champs du rapport.",
+      "Envoi automatique chaque soir, rappels aux chefs de service, statistiques, export CSV, journal d'audit, sauvegarde."
+    ]
+  }
+]
