@@ -1,0 +1,23 @@
+# Serveur perso (VPS) : HTTPS automatique avec Caddy.
+#   1. pointer un nom de domaine (enregistrement A) vers l'IP du serveur
+#   2. créer un fichier .env contenant :  RAASD_DOMAIN=raasd.mon-domaine.com
+#   3. docker compose up -d --build
+services:
+  raasd:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - raasd-data:/app/data
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      RAASD_DOMAIN: ${RAASD_DOMAIN:?définir RAASD_DOMAIN dans .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+    depends_on: [raasd]
+volumes:
+  raasd-data:
+  caddy-data:

@@ -1,0 +1,13 @@
+# Déploiement en un clic sur Render : New + > Blueprint > choisir ce dépôt.
+# Le disque persistant est indispensable (base de données + photos) : il impose un plan payant (starter).
+services:
+  - type: web
+    name: raasd
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/boot
+    autoDeploy: true
+    disk:
+      name: raasd-data
+      mountPath: /app/data
+      sizeGB: 1
