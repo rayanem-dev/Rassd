@@ -58,3 +58,6 @@ test/     tests d'intégration
 ```
 
 © 2026 JawlaDev — Tous droits réservés
+
+## Windows : lanceur
+Double-cliquez sur `Lancer-Raasd.bat` : il vérifie Node.js (22.13 ou plus), affiche l'adresse à donner aux autres PC du réseau et ouvre le navigateur. Laissez la fenêtre ouverte pendant l'utilisation.
