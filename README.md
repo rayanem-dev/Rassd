@@ -61,3 +61,6 @@ test/     tests d'intégration
 
 ## Windows : lanceur
 Double-cliquez sur `Lancer-Raasd.bat` : il vérifie Node.js (22.13 ou plus), affiche l'adresse à donner aux autres PC du réseau et ouvre le navigateur. Laissez la fenêtre ouverte pendant l'utilisation.
+
+### Démarrage automatique (Windows)
+`Installer-demarrage-auto.bat` crée une tâche planifiée : Raasd se lance sans fenêtre à chaque ouverture de session (journal : `data\raasd.log`). `Retirer-demarrage-auto.bat` l'enlève. Pour un PC serveur, activez aussi la connexion automatique de Windows.
