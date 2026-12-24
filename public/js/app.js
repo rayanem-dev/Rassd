@@ -6,7 +6,7 @@ let boot = null, footerOn = false;
 // ---------- Marque blanche : couleur et nom de l'organisation ----------
 function lighten(hex, k) { const n = parseInt(hex.slice(1), 16); const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v + (255 - v) * k)); return '#' + c.map((v) => v.toString(16).padStart(2, '0')).join(''); }
 function applyBrand(color, org, tagline) {
-  const r = document.documentElement.style, c = /^#[0-9a-fA-F]{6}$/.test(color) ? color : '#E85D04';
+  const r = document.documentElement.style, c = /^#[0-9a-fA-F]{6}$/.test(color) ? color : '#1A9DB8';
   r.setProperty('--brand', c); r.setProperty('--brand-2', lighten(c, .22)); r.setProperty('--brand-soft', c + '1F');
   document.getElementById('meta-theme').setAttribute('content', c);
   document.title = `${org || 'Raasd'} — Rapports journaliers`;
@@ -54,7 +54,7 @@ function mountAide(route) {
 
 // ---------- Écrans d'accès ----------
 function ecran(titre, sousTitre, corps) {
-  clear(app).append(h('div', { class: 'ecran' }, h('div', { class: 'carte' }, h('div', { class: 'logo-g', text: (boot?.org_name || 'R').trim()[0].toUpperCase() }), h('h1', { text: titre }), h('p', { class: 'muted', text: sousTitre }), corps)));
+  clear(app).append(h('div', { class: 'ecran' }, h('div', { class: 'carte' }, h('img', { class: 'logo-prod', src: '/logo.png', alt: 'Raasd' }), h('h1', { text: titre }), h('p', { class: 'muted', text: sousTitre }), corps)));
 }
 function formLogin() {
   const email = h('input', { type: 'email', autocomplete: 'username', required: true, autofocus: true }), pw = h('input', { type: 'password', autocomplete: 'current-password', required: true }), err = h('div', { class: 'msg err', hidden: true });

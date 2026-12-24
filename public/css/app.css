@@ -1,5 +1,5 @@
 :root {
-  --brand: #E85D04; --brand-2: #F48C06; --brand-soft: rgba(232,93,4,.12);
+  --brand: #1A9DB8; --brand-2: #3DB5CE; --brand-soft: rgba(26,157,184,.12);
   --bg: #F6F5F2; --surface: #fff; --text: #1B1D23; --muted: #6B7280; --border: #E2E4E9; --shadow: 0 1px 3px rgba(16,24,40,.08), 0 6px 20px rgba(16,24,40,.05);
   --ok: #166534; --ok-bg: #DCFCE7; --warn: #92400E; --warn-bg: #FEF3C7; --err: #B42318; --err-bg: #FEE4E2; --info: #1E40AF; --info-bg: #DBEAFE;
   --bdp-accent: var(--brand); --bdp-card: var(--surface); --bdp-ink: var(--text); --bdp-muted: var(--muted); --bdp-line: var(--border);
@@ -110,3 +110,5 @@ mark.q { background: #FDE68A; color: #111; border-radius: 3px; }
 .matrice td, .matrice th { text-align: center; } .matrice td:first-child, .matrice th:first-child { text-align: left; }
 .aide-btn { position: fixed; left: 12px; bottom: 12px; z-index: 90; width: 36px; height: 36px; border-radius: 50%; border: 2px solid #fff; background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; font: 800 16px sans-serif; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.28); padding: 0; }
 @media print { .top, .nav, .bdp-foot, .bdp-prefs, .aide-btn, .toast, .barre, .btn { display: none !important; } .coque { display: block; } main.page { padding: 0; max-width: none; } body { background: #fff; } }
+
+.ecran .logo-prod { display: block; width: 210px; max-width: 70%; height: auto; margin: 0 auto 10px; }

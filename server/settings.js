@@ -1,7 +1,7 @@
 import { bad } from './util.js';
 
 export const DEFAULTS = {
-  org_name: 'Mon organisation', org_tagline: 'Rapports journaliers', brand_color: '#E85D04', tz: 'Europe/Paris', base_url: '',
+  org_name: 'Mon organisation', org_tagline: 'Rapports journaliers', brand_color: '#1A9DB8', tz: 'Europe/Paris', base_url: '',
   label_site: 'Chantier', label_sites: 'Chantiers', label_service: 'Service', label_services: 'Services',
   work_days: [1, 2, 3, 4, 5],
   rep_require_effectif: true, rep_use_lignes: true, rep_use_avancement: true, rep_use_difficultes: true, rep_use_commentaire: true, rep_text_max: 1000,
